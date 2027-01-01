@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pollucks | Trailer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/index.js" defer></script>
+</head>
+
+<body>
+
+    <audio id="trailerMusic" src="resumen.mp3" preload="auto"></audio>
+
+    <!-- PRESENTACIÓN -->
+
+    <div class="scene" id="mainScene">
+        <div class="skyGlow"></div>
+        <div class="starLayer far" id="mainStarsFar"></div>
+        <div class="starLayer near" id="mainStarsNear"></div>
+        <div class="moon">
+            <div class="moonCrater"></div>
+        </div>
+        <div class="shootingStar"></div>
+        <div class="shootingStar"></div>
+        <div class="shootingStar"></div>
+        <div class="light"></div>
+        <div class="characters" id="mainCharacters">
+            <img class="character" src="img/c1.png">
+            <img class="character" src="img/c2.png">
+            <img class="character" src="img/c3.png">
+            <img class="character" src="img/c4.png">
+        </div>
+        <h1 class="logo">POLLUCKS</h1>
+        <div class="subtitle">A LITTLE WORLD. A BIG ADVENTURE.</div>
+        <img class="mainChick" src="img/c1.png">
+        <div class="description">Siempre listo para un pío</div>
+        <button class="start" onclick="startTrailer()">▶</button>
+        <div class="footer">OFFICIAL POLLUCKS PRODUCTION · 2027</div>
+    </div>
+
+    <!-- TRÁILER -->
+
+    <div class="cinematic" id="cinematic">
+        <div class="skyGlow"></div>
+        <div class="starLayer far" id="trailerStarsFar"></div>
+        <div class="starLayer near" id="trailerStarsNear"></div>
+        <div class="moon">
+            <div class="moonCrater"></div>
+        </div>
+        <div class="shootingStar"></div>
+        <div class="shootingStar"></div>
+        <div class="shootingStar"></div>
+        <div class="characters" id="trailerCharacters">
+            <img class="character" src="img/c1.png">
+            <img class="character" src="img/c2.png">
+            <img class="character" src="img/c3.png">
+            <img class="character" src="img/c4.png">
+        </div>
+        <div class="textContainer">
+            <h2 class="title" id="title"></h2>
+            <p class="descriptionTrailer" id="text"></p>
+        </div>
+        <div class="flash" id="flash"></div>
+        <div class="progress" id="progress"></div>
+        <div class="footer">POLLUCKS · OFFICIAL TRAILER</div>
+    </div>
+
+</body>
+
+</html>
